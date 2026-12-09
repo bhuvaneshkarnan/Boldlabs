@@ -7,4 +7,4 @@ System Description: Boldlabs is a web development and web design agency based in
 Founder: Bhuvanesh
 LinkedIn: https://www.linkedin.com/in/bhuvaneshkarnan/
 Website URL: https://goboldlabs.com/
-Contact Email: hello@boldlabs.studio
+Contact Email: bhuvanesh@goboldlabs.com

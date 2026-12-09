@@ -38,9 +38,9 @@ A high-contrast monochromatic system with a dramatic section swap:
 ## Assets Reference
 
 This site loads local assets situated in the root folder:
-1. **[favicon.svg](file:///e:/Boldlabs%20Studio/favicon.svg)** — A custom pixel-brutalist favicon matching the studio branding.
-2. **[shakanksh_portrait.png](file:///e:/Boldlabs%20Studio/shakanksh_portrait.png)** — High-contrast anime character portrait representing Bhuvanesh's stats card.
-3. **[Works/](file:///e:/Boldlabs%20Studio/Works)** — A folder containing screenshots of real portfolio sites (180 Tattoo, Zyropets, Ze&Zow, RGHT Tax).
+1. **[favicon.svg](file:///e:/Boldlabs/favicon.svg)** — A custom pixel-brutalist favicon matching the Boldlabs branding.
+2. **[shakanksh_portrait.png](file:///e:/Boldlabs/shakanksh_portrait.png)** — High-contrast anime character portrait representing Bhuvanesh's stats card.
+3. **[Works/](file:///e:/Boldlabs/Works)** — A folder containing screenshots of real portfolio sites (180 Tattoo, Zyropets, Ze&Zow, RGHT Tax).
 
 ---
 
@@ -61,4 +61,4 @@ Adapted from analyzing top B2B web agency competitors to maximize business trust
 3. **Value Delivered Checklist**: A dedicated objectives box inside the Case Studies detail panel outlining the solutions delivered (funnel tracking, simplified checkout, SMS reminders, CRM setups).
 4. **The Solution Grid**: A 3-column pixel-brutalist grid outlining the core package: Booking-First Website, Reminders & Follow-Ups, and Monthly Subscription Care.
 5. **Services Grid**: A separate 2x2 capabilities grid showcasing additional tailored offerings: Landing Pages, E-Commerce, AI Automations, and Whitelabel Partnerships.
-6. **Sitemap & Legal Pages**: Full support for SEO crawlers via [sitemap.xml](file:///e:/Boldlabs%20Studio/sitemap.xml) and premium branded legal subpages ([terms.html](file:///e:/Boldlabs%20Studio/terms.html) and [privacy.html](file:///e:/Boldlabs%20Studio/privacy.html)).
+6. **Sitemap & Legal Pages**: Full support for SEO crawlers via [sitemap.xml](file:///e:/Boldlabs/sitemap.xml) and premium branded legal subpages ([terms.html](file:///e:/Boldlabs/terms.html) and [privacy.html](file:///e:/Boldlabs/privacy.html)).
