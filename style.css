@@ -3132,3 +3132,152 @@ body:not(.dark-mode) .section:not(.about-section):not(.dark-section) .section-su
   font-weight: 700 !important;
 }
 
+/* ==========================================================================
+   DIRECT WHATSAPP LAUNCHPAD CARD (REPLACES FRICTION CONTACT FORMS)
+   ========================================================================== */
+.wa-direct-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  color: #0F172A;
+  text-align: left;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.wa-direct-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #047857;
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.wa-direct-title {
+  font-family: var(--font-display) !important;
+  font-size: 1.4rem !important;
+  font-weight: 800 !important;
+  color: #0F172A !important;
+  margin: 0 0 8px 0 !important;
+  line-height: 1.2 !important;
+}
+
+.wa-direct-sub {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.55;
+  margin: 0 0 20px 0;
+}
+
+.wa-direct-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wa-direct-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 9999px;
+  font-family: var(--font-sans) !important;
+  font-size: 0.92rem;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  text-align: center;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  cursor: pointer;
+  line-height: 1.25;
+}
+
+.wa-direct-btn-primary {
+  background-color: #25D366 !important;
+  color: #0F172A !important;
+  border: 1px solid #16A34A !important;
+}
+
+.wa-direct-btn-primary:hover {
+  background-color: #1FC45B !important;
+  color: #000000 !important;
+}
+
+.wa-direct-btn-blue {
+  background-color: #0052FF !important;
+  color: #FFFFFF !important;
+  border: 1px solid #0052FF !important;
+}
+
+.wa-direct-btn-blue:hover {
+  background-color: #0041CC !important;
+  color: #FFFFFF !important;
+}
+
+.wa-direct-btn-outline {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+  border: 1px solid #CBD5E1 !important;
+  font-weight: 600 !important;
+}
+
+.wa-direct-btn-outline:hover {
+  background-color: #EFF6FF !important;
+  color: #0052FF !important;
+  border-color: #0052FF !important;
+}
+
+.wa-direct-meta {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #E2E8F0;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: #475569;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 16px;
+  text-align: center;
+}
+
+.wa-direct-meta a {
+  color: #0F172A;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.wa-direct-meta a:hover {
+  color: #0052FF;
+}
+
+#build-together,
+#contact {
+  scroll-margin-top: 90px;
+}
+
+@media (max-width: 768px) {
+  .wa-direct-card {
+    padding: 20px 16px !important;
+  }
+  .wa-direct-title {
+    font-size: 1.25rem !important;
+  }
+  .wa-direct-btn {
+    padding: 13px 16px !important;
+    font-size: 0.86rem !important;
+  }
+}
+
