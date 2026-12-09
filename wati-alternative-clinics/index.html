@@ -263,11 +263,34 @@
 
     /* Footer */
     footer {
-      padding: 40px 0;
+      background: #050B20;
+      color: #94A3B8;
+      padding: 44px 0 36px;
       text-align: center;
-      font-size: 0.84rem;
-      color: var(--color-muted-text);
-      border-top: 1px solid var(--color-border);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    footer .footer-alt-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-bottom: 16px;
+    }
+    footer .footer-alt-links a {
+      color: #CBD5E1;
+      text-decoration: none;
+      font-weight: 400;
+      transition: color 0.15s ease;
+    }
+    footer .footer-alt-links a:hover {
+      color: #FFFFFF;
+    }
+    footer .footer-alt-copy {
+      color: #94A3B8;
+      font-size: 0.8rem;
+      margin: 0;
     }
 
     @media (max-width: 768px) {
@@ -466,10 +489,17 @@
     </section>
   </main>
 
-  <footer>
+  <footer role="contentinfo">
     <div class="container">
-      <p style="margin-bottom: 8px;">&copy; 2026 Boldlabs Studio. Official Meta Tech Partner.</p>
-      <p><a href="/" style="color: var(--color-brand-blue); text-decoration: none;">Boldlabs Home</a> &middot; <a href="/clinics" style="color: var(--color-brand-blue); text-decoration: none;">Clinic WhatsApp AI</a> &middot; <a href="/blog/wati-alternative-for-clinics" style="color: var(--color-brand-blue); text-decoration: none;">Read Engineering Breakdown</a></p>
+      <div class="footer-alt-links">
+        <a href="/">Home</a>
+        <a href="/clinics">Clinic WhatsApp AI</a>
+        <a href="/about">About Bhuvanesh</a>
+        <a href="/blog">Journal</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+      <p class="footer-alt-copy">&copy; 2026 Boldlabs Studio &middot; Bhuvanesh Karnan</p>
     </div>
   </footer>
 

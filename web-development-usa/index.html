@@ -452,85 +452,69 @@
   </main>
 
   <!-- Standardized Main Footer -->
-  <footer class="main-footer" style="background: #000000; border-top: 2px solid #1E293B; padding-top: var(--space-2xl);">
+  <footer class="main-footer" role="contentinfo">
     <div class="container">
-      <div class="footer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-xl); margin-bottom: var(--space-xl);">
-        <!-- Column 1: Brand & Verified NAP -->
+      <div class="footer-grid">
         <div class="footer-brand-col">
-          <div class="footer-logo" style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; color: #FFFFFF; margin-bottom: 8px;">BOLDLABS</div>
-          <p class="footer-tagline" style="font-size: 0.82rem; color: #94A3B8; line-height: 1.5; margin-bottom: var(--space-md);">
-            Booking-first websites & 24/7 AI WhatsApp receptionists for service businesses.
-          </p>
-
-          <!-- Verified Local NAP Address -->
-          <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #CBD5E1; line-height: 1.6; border-left: 2px solid #25D366; padding-left: 10px;">
-            <strong style="color: #FFFFFF;">Boldlabs</strong><br>
-            3/481 Muneeswarar Nagar, Mahatma 1st Cross St,<br>
-            Uchaparambumedu, Madurai 625014,<br>
-            Tamil Nadu, India.<br>
-            <a href="tel:+918870341570" style="color: #25D366; text-decoration: none; font-weight: 700; display: inline-block; margin-top: 4px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block; vertical-align:-2px; margin-right:4px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Direct Call: +91 88703 41570</a><br>
-            <a href="https://wa.me/919514925790" target="_blank" rel="noopener" style="color: #25D366; text-decoration: none; font-weight: 700; display: inline-block; margin-top: 2px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block; vertical-align:-2px; margin-right:4px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp: +91 95149 25790</a>
+          <div class="footer-logo">BOLDLABS</div>
+          <p class="footer-tagline">Custom websites &amp; 24/7 AI WhatsApp receptionists for service businesses.</p>
+          <p class="footer-location">Madurai 625014, Tamil Nadu, India</p>
+          <div class="footer-social-links">
+            <a href="https://wa.me/919514925790" target="_blank" rel="noopener">WhatsApp</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="tel:+918870341570">Call</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="https://www.linkedin.com/in/bhuvaneshkarnan/" target="_blank" rel="noopener">LinkedIn</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="https://www.instagram.com/goboldlabs" target="_blank" rel="noopener">Instagram</a>
           </div>
         </div>
 
-        <!-- Column 2: Navigation -->
         <div>
-          <h3 class="footer-col-title" style="font-family: var(--font-display); font-size: 0.9rem; color: #FFFFFF; text-transform: uppercase; margin-bottom: 12px;">Navigation</h3>
-          <ul class="footer-links" style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.82rem;">
-            <li><a href="/#services" style="color: #94A3B8; text-decoration: none;">Services & Automation</a></li>
-            <li><a href="/#latest-drop" style="color: #94A3B8; text-decoration: none;">Case Studies</a></li>
-            <li><a href="/#timeline" style="color: #94A3B8; text-decoration: none;">5-Step Process</a></li>
-            <li><a href="/about" style="color: #94A3B8; text-decoration: none;">About Bhuvanesh</a></li>
-            <li><a href="/#plans" style="color: #94A3B8; text-decoration: none;">Pricing Retainers</a></li>
+          <h3 class="footer-col-title">Company</h3>
+          <ul class="footer-links">
+            <li><a href="/#services">Services</a></li>
+            <li><a href="/#latest-drop">Case Studies</a></li>
+            <li><a href="/#plans">Pricing</a></li>
+            <li><a href="/about">About Bhuvanesh</a></li>
+            <li><a href="/blog">Journal</a></li>
           </ul>
         </div>
 
-        <!-- Column 3: Trust & Direct -->
         <div>
-          <h3 class="footer-col-title" style="font-family: var(--font-display); font-size: 0.9rem; color: #FFFFFF; text-transform: uppercase; margin-bottom: 12px;">Trust & Direct</h3>
-          <ul class="footer-links" style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.82rem;">
-            <li><a href="/blog" style="color: #94A3B8; text-decoration: none;">Engineering Blog</a></li>
-            <li><a href="https://wa.me/919514925790" target="_blank" rel="noopener" style="color: #25D366; text-decoration: none; font-weight: 700;">WhatsApp: +91 95149 25790</a></li>
-            <li><a href="tel:+918870341570" style="color: #94A3B8; text-decoration: none;">Direct Call: +91 88703 41570</a></li>
-            <li><a href="#contact" style="color: #94A3B8; text-decoration: none;">Book Discovery Call</a></li>
+          <h3 class="footer-col-title">Solutions</h3>
+          <ul class="footer-links">
+            <li><a href="/business-website">Business Websites</a></li>
+            <li><a href="/clinics">Clinic WhatsApp AI</a></li>
+            <li><a href="/ai-automations">AI Automations</a></li>
+            <li><a href="/landing-page">Landing Pages</a></li>
+            <li><a href="/monthly-care">Monthly Care</a></li>
           </ul>
         </div>
 
-        <!-- Column 4: Social Connect & Legal -->
         <div>
-          <h3 class="footer-col-title" style="font-family: var(--font-display); font-size: 0.9rem; color: #FFFFFF; text-transform: uppercase; margin-bottom: 12px;">Connect</h3>
-          <div style="display: flex; flex-direction: column; gap: 8px; font-size: 0.82rem; font-family: var(--font-mono);">
-            <a href="https://www.linkedin.com/in/bhuvaneshkarnan/" target="_blank" rel="noopener" style="color: #94A3B8; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
-              LinkedIn Profile
-            </a>
-            <a href="https://www.instagram.com/goboldlabs" target="_blank" rel="noopener" style="color: #94A3B8; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
-              Instagram @goboldlabs
-            </a>
-            <a href="https://www.facebook.com/goboldlabs" target="_blank" rel="noopener" style="color: #94A3B8; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
-              Facebook @goboldlabs
-            </a>
-                        <a href="mailto:bhuvanesh@goboldlabs.com" style="color: #94A3B8; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-top: 4px;">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              bhuvanesh@goboldlabs.com
-            </a>
-          </div>
+          <h3 class="footer-col-title">Locations</h3>
+          <ul class="footer-links">
+            <li><a href="/web-development-madurai">Madurai</a></li>
+            <li><a href="/web-development-bangalore">Bangalore</a></li>
+            <li><a href="/web-development-mumbai">Mumbai</a></li>
+            <li><a href="/web-development-usa">US</a> &middot; <a href="/web-development-uk">UK</a> &middot; <a href="/web-development-canada">Canada</a></li>
+            <li><a href="mailto:bhuvanesh@goboldlabs.com">bhuvanesh@goboldlabs.com</a></li>
+          </ul>
         </div>
       </div>
-
     </div>
-  </div>
 
-  <!-- Bottom Bar -->
-  <div class="footer-bottom" style="background: #000000; border-top: 1px solid #1E293B; padding: var(--space-lg) 0; width: 100%; font-family: var(--font-mono); font-size: 0.75rem; color: #64748B;">
-    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
-      <span>© 2026 Boldlabs — Bhuvanesh Karnan. All rights reserved.</span>
-      <div style="display: flex; gap: 16px;">
-        <a href="/terms" style="color: #64748B; text-decoration: none;">Terms of Service</a>
-        <a href="/privacy" style="color: #64748B; text-decoration: none;">Privacy Policy</a>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2026 Boldlabs Studio &middot; Bhuvanesh Karnan</span>
+        <div class="footer-legal-links">
+          <a href="/terms">Terms of Service</a>
+          <a href="/privacy">Privacy Policy</a>
+        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
   <script>
     // Mobile Menu Toggle
