@@ -1048,6 +1048,102 @@
       white-space: nowrap;
     }
 
+    /* Platform Comparison Band Before FAQ */
+    .compare-band {
+      padding: 52px 0;
+      background: #FFFFFF;
+      border-top: 1px solid #E2E8F0;
+    }
+    .compare-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 28px;
+    }
+    .compare-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #0055FE;
+      display: block;
+      margin-bottom: 8px;
+    }
+    .compare-title {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      line-height: 1.2;
+      color: #0F172A;
+      margin: 0 0 8px;
+    }
+    .compare-sub {
+      font-size: 0.95rem;
+      color: #475569;
+      margin: 0;
+    }
+    .compare-grid {
+      max-width: 980px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 960px) {
+      .compare-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .compare-card {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 18px 18px 16px;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .compare-card:hover {
+      border-color: #0055FE;
+      background: #FFFFFF;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 85, 254, 0.08);
+    }
+    .compare-card-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #475569;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .compare-card-title {
+      font-family: var(--font-sans);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #0F172A;
+      margin: 0 0 6px;
+      line-height: 1.25;
+    }
+    .compare-card-desc {
+      font-size: 0.84rem;
+      color: #475569;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .compare-card-link {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #0055FE;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
     /* Compact FAQ Accordion */
     .faq-section {
       padding: 56px 0 64px;
@@ -1357,6 +1453,9 @@
       .single-plan-card { padding: 20px 16px; border-radius: 16px; }
       .included-matrix-card { border-radius: 16px; }
       .included-matrix-table th, .included-matrix-table td { padding: 11px 12px; font-size: 12.5px; }
+      .compare-band { padding: 36px 0; }
+      .compare-title { font-size: 24px; }
+      .compare-grid { grid-template-columns: 1fr; gap: 12px; }
       .faq-section { padding: 36px 0 42px; }
       .footer-sky-section { padding: 48px 0 36px; }
       .footer-cta-row { flex-direction: column; max-width: 300px; margin: 0 auto 28px; }
@@ -1773,7 +1872,56 @@
       </div>
     </section>
 
-    <!-- SECTION 4: 4 CONCISE FAQS -->
+    <!-- SECTION 4: COMPETITOR COMPARISONS BEFORE FAQ -->
+    <section id="compare" class="compare-band">
+      <div class="container">
+        <div class="compare-header">
+          <span class="compare-eyebrow">COMPARE ALTERNATIVES</span>
+          <h2 class="compare-title">Evaluating WATI, AISensy, Interakt, or Gallabox?</h2>
+          <p class="compare-sub">See why Indian clinics switch from generic WhatsApp tools to a managed booking system.</p>
+        </div>
+
+        <div class="compare-grid">
+          <a href="/wati-alternative-clinics" class="compare-card">
+            <div>
+              <span class="compare-card-kicker">VS WATI</span>
+              <h3 class="compare-card-title">WATI Alternative</h3>
+              <p class="compare-card-desc">Zero per-agent pricing or manual flow builder overhead. Built-in 15-minute turnkey setup.</p>
+            </div>
+            <span class="compare-card-link">Compare vs WATI &rarr;</span>
+          </a>
+
+          <a href="/aisensy-alternative-clinics" class="compare-card">
+            <div>
+              <span class="compare-card-kicker">VS AISENSY</span>
+              <h3 class="compare-card-title">AISensy Alternative</h3>
+              <p class="compare-card-desc">WhatsApp + Instagram AI, Google Calendar sync, and Mobile CRM included in one flat plan.</p>
+            </div>
+            <span class="compare-card-link">Compare vs AISensy &rarr;</span>
+          </a>
+
+          <a href="/interakt-alternative-clinics" class="compare-card">
+            <div>
+              <span class="compare-card-kicker">VS INTERAKT</span>
+              <h3 class="compare-card-title">Interakt Alternative</h3>
+              <p class="compare-card-desc">Designed for clinic consultations &amp; follow-ups instead of e-commerce order catalogs.</p>
+            </div>
+            <span class="compare-card-link">Compare vs Interakt &rarr;</span>
+          </a>
+
+          <a href="/gallabox-alternative-clinics" class="compare-card">
+            <div>
+              <span class="compare-card-kicker">VS GALLABOX</span>
+              <h3 class="compare-card-title">Gallabox Alternative</h3>
+              <p class="compare-card-desc">AI agent updates leads and reminders automatically without managing bot flowcharts.</p>
+            </div>
+            <span class="compare-card-link">Compare vs Gallabox &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 4 CONCISE FAQS -->
     <section id="faq" class="faq-section">
       <div class="container">
         <h2 class="faq-headline">Quick Answers Before You Start</h2>
