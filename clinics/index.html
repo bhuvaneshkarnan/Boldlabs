@@ -1564,14 +1564,14 @@
                 </div>
                 <div class="proof-media-box" id="proof-media-container">
                   <picture>
-                    <source srcset="/assets/crm-screenshot.webp" type="image/webp">
-                    <img src="/assets/crm-screenshot.png" onerror="this.onerror=null; this.src='../assets/crm-screenshot.png';" alt="Mind Body Recovery Live Clinic CRM Workspace" loading="lazy">
+                    <source id="proof-crm-webp" srcset="/assets/crm-screenshot.webp" type="image/webp">
+                    <img id="proof-crm-img" src="/assets/crm-screenshot.png" onerror="this.onerror=null; this.src='../assets/crm-screenshot.png';" alt="Mind Body Recovery Live Clinic CRM Workspace">
                   </picture>
                 </div>
                 <div class="proof-metrics-bar" aria-label="Mind Body Recovery Key CRM Metrics">
-                  <span class="proof-metric-chip"><strong>₹4,56,876</strong> collected fees</span>
+                  <span class="proof-metric-chip" id="mbr-rev-chip"><strong>₹4,56,876</strong> collected fees</span>
                   <span class="proof-metric-chip"><strong>1,381</strong> inquiries</span>
-                  <span class="proof-metric-chip"><strong>₹1,166</strong> avg / visit</span>
+                  <span class="proof-metric-chip" id="mbr-avg-chip"><strong>₹1,166</strong> avg / visit</span>
                 </div>
                 <div class="proof-video-trigger-row">
                   <span style="font-size: 0.8rem; color: #E2E8F0; font-weight: 500;">Dr. Sameer's Video Review</span>
@@ -1642,7 +1642,7 @@
               <p class="story-body">
                 Patients reached out late at night or while practitioners were in active sessions, leaving WhatsApp messages sitting unread. We connected Mind Body Recovery to Boldlabs CRM and 24/7 WhatsApp automation so every inquiry received fees, open slots, and calendar confirmation in 3 seconds, backed by automated 24h &amp; 2h visit reminders.
               </p>
-              <p class="story-note">
+              <p class="story-note" id="story-01-note">
                 Verified CRM export &middot; 392 completed + 200 upcoming visits &middot; ₹4,56,876 collected revenue (₹1,166 avg ticket)
               </p>
             </article>
@@ -2082,11 +2082,20 @@
       });
 
       // Inline Video Toggle Inside Mind Body Recovery Proof Card
+      let currentIsMY = Boolean(window.BoldlabsGeo && window.BoldlabsGeo.getInitialIsMY());
       const videoBtn = document.getElementById('toggle-sameer-video-btn');
       const proofMediaBox = document.getElementById('proof-media-container');
       let showingVideo = false;
+
+      function getProofSnapshotHtml() {
+        const stem = currentIsMY ? 'crm-screenshot-my' : 'crm-screenshot';
+        return '<picture>' +
+          '<source id="proof-crm-webp" srcset="/assets/' + stem + '.webp" type="image/webp">' +
+          '<img id="proof-crm-img" src="/assets/' + stem + '.png" onerror="this.onerror=null; this.src=\'../assets/' + stem + '.png\';" alt="Mind Body Recovery Live Clinic CRM Workspace">' +
+          '</picture>';
+      }
+
       if (videoBtn && proofMediaBox) {
-        const crmSnapshotHtml = proofMediaBox.innerHTML;
         videoBtn.addEventListener('click', function() {
           showingVideo = !showingVideo;
           if (showingVideo) {
@@ -2095,7 +2104,7 @@
             videoBtn.textContent = 'Show CRM Screenshot';
           } else {
             proofMediaBox.classList.remove('is-video');
-            proofMediaBox.innerHTML = crmSnapshotHtml;
+            proofMediaBox.innerHTML = getProofSnapshotHtml();
             videoBtn.textContent = 'Watch Video ->';
           }
         });
@@ -2162,8 +2171,6 @@
           document.body.classList.remove('modal-open-lock');
         }
       }
-
-      let currentIsMY = Boolean(window.BoldlabsGeo && window.BoldlabsGeo.getInitialIsMY());
 
       document.querySelectorAll('.open-trial-modal-btn').forEach(btn => {
         btn.addEventListener('click', function(e) {
@@ -2286,6 +2293,28 @@
         const directWaBtn = document.getElementById('clinic-direct-wa-btn');
         const aiLangsEl = document.getElementById('ai-langs-sub');
         const compareSubEl = document.getElementById('compare-sub-copy');
+        const mbrRevChipEl = document.getElementById('mbr-rev-chip');
+        const mbrAvgChipEl = document.getElementById('mbr-avg-chip');
+        const story01NoteEl = document.getElementById('story-01-note');
+
+        if (!showingVideo && proofMediaBox) {
+          proofMediaBox.innerHTML = getProofSnapshotHtml();
+        }
+        if (mbrRevChipEl) {
+          mbrRevChipEl.innerHTML = isMY
+            ? '<strong>~RM 23,400</strong> collected eq.'
+            : '<strong>₹4,56,876</strong> collected fees';
+        }
+        if (mbrAvgChipEl) {
+          mbrAvgChipEl.innerHTML = isMY
+            ? '<strong>~RM 60</strong> avg / visit'
+            : '<strong>₹1,166</strong> avg / visit';
+        }
+        if (story01NoteEl) {
+          story01NoteEl.innerHTML = isMY
+            ? 'Verified CRM export &middot; 392 completed + 200 upcoming visits &middot; ~RM 23,400 eq. revenue (~RM 60 avg ticket)'
+            : 'Verified CRM export &middot; 392 completed + 200 upcoming visits &middot; ₹4,56,876 collected revenue (₹1,166 avg ticket)';
+        }
 
         if (mathsDark) mathsDark.textContent = isMY ? 'RM 249 a clinic a month' : '₹2,499 a clinic a month';
         if (mathsGreen) mathsGreen.textContent = isMY ? 'is about RM 8 a day.' : 'is about ₹83 a day.';
