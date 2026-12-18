@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Boldlabs Clinics | Real Clinic Proof, WhatsApp &amp; Instagram AI + CRM (₹2,499/mo)</title>
-  <meta name="description" content="How Mind Body Recovery recovered 592 appointments in 3.5 months and A3 Ayush Health Care recovered 206 appointments in 2 months. WhatsApp + Instagram AI &amp; CRM for ₹2,499/mo (~₹83/day).">
+  <title>Boldlabs Clinics | Real Clinic Proof, WhatsApp &amp; Instagram AI + CRM</title>
+  <meta name="description" content="How Mind Body Recovery recovered 592 appointments (₹4,56,876 revenue) in 3.5 months and A3 Ayush Health Care recovered 206 appointments in 2 months. WhatsApp + Instagram AI &amp; CRM with a 7-Day Free Trial.">
   <meta name="keywords" content="WhatsApp automation clinics, Instagram automation clinics, clinic CRM India, Mind Body Recovery case study, A3 Ayush Health Care, doctor appointment booking bot">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.goboldlabs.com/clinics">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.goboldlabs.com/clinics">
   <meta property="og:title" content="Boldlabs Clinics | Real Clinic Proof, WhatsApp + Instagram AI &amp; CRM">
-  <meta property="og:description" content="592 appointments recovered in 3.5 months at Mind Body Recovery &amp; 206 in 2 months at A3 Ayush Health Care. One ₹2,499/mo (~₹83/day) clinic plan.">
+  <meta property="og:description" content="592 appointments recovered at Mind Body Recovery &amp; 206 at A3 Ayush Health Care. One all-inclusive clinic plan with a 7-Day Free Trial.">
   <meta property="og:image" content="https://www.goboldlabs.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://www.goboldlabs.com/clinics">
   <meta property="twitter:title" content="Boldlabs Clinics | Real Clinic Proof, WhatsApp + Instagram AI &amp; CRM">
-  <meta property="twitter:description" content="592 appointments recovered in 3.5 months at Mind Body Recovery &amp; 206 in 2 months at A3 Ayush Health Care. One ₹2,499/mo (~₹83/day) clinic plan.">
+  <meta property="twitter:description" content="592 appointments recovered at Mind Body Recovery &amp; 206 at A3 Ayush Health Care. One all-inclusive clinic plan with a 7-Day Free Trial.">
   <meta property="twitter:image" content="https://www.goboldlabs.com/og-image.png">
 
   <!-- Fonts -->
@@ -97,7 +97,7 @@
           },
           {
             "@type": "Question",
-            "name": "Are both WhatsApp and Instagram included in the ₹2,499 plan?",
+            "name": "Are both WhatsApp and Instagram included in the single plan?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. One unified plan at ₹2,499/mo + GST covers WhatsApp + Instagram AI, the AI agent that replies/qualifies/updates leads, Mobile App + Web CRM, tasks, follow-up reminders, activity timeline, and lead auto/manual assignment."
@@ -105,7 +105,7 @@
           },
           {
             "@type": "Question",
-            "name": "Are there any WhatsApp or Meta charges outside the ₹2,499 plan?",
+            "name": "Are there any WhatsApp or Meta charges outside the Boldlabs plan?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Boldlabs adds zero per-chat software markup. Incoming customer chats use the Official Meta Cloud API, and Meta bills outgoing business-initiated WhatsApp conversations to your clinic directly."
@@ -113,10 +113,10 @@
           },
           {
             "@type": "Question",
-            "name": "How fast is the 15-minute setup and 3 Day Free Trial?",
+            "name": "How fast is the 15-minute setup and 7 Day Free Trial?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We connect your existing clinic WhatsApp Business number and Instagram account in 15 minutes with zero flowcharts to build. You test everything live for 3 days with zero lock-in."
+              "text": "We connect your existing clinic WhatsApp Business number and Instagram account in 15 minutes with zero flowcharts to build. You test everything live for 7 days with zero lock-in."
             }
           }
         ]
@@ -472,14 +472,37 @@
       border-radius: 14px;
       overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.14);
-      background: #020617;
-      margin-bottom: 12px;
+      background: #FFFFFF;
+      padding: 6px;
+      margin-bottom: 10px;
+    }
+    .proof-media-box.is-video {
+      background: #000000;
+      padding: 0;
     }
     .proof-media-box img {
       width: 100%;
       height: auto;
       display: block;
+      border-radius: 8px;
     }
+    .proof-metrics-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .proof-metric-chip {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #E2E8F0;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 5px 10px;
+    }
+    .proof-metric-chip strong { color: #34D399; }
     .proof-video-wrap {
       position: relative;
       width: 100%;
@@ -712,6 +735,174 @@
       font-size: 0.74rem;
       font-weight: 700;
       color: #0F172A;
+    }
+
+    /* Interactive Missed-Appointment ROI Calculator */
+    .roi-calc-wrap {
+      margin: 22px 0 22px;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 18px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 24px;
+      align-items: center;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+    .roi-calc-inputs {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .roi-calc-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0055FE;
+      margin-bottom: -8px;
+    }
+    .roi-slider-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .roi-slider-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .roi-slider-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #0F172A;
+    }
+    .roi-slider-val {
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #0055FE;
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .roi-range-input {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 9999px;
+      background: #E2E8F0;
+      outline: none;
+      cursor: pointer;
+    }
+    .roi-range-input::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #0055FE;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0, 85, 254, 0.35);
+      cursor: pointer;
+    }
+    .roi-range-input::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #0055FE;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0, 85, 254, 0.35);
+      cursor: pointer;
+    }
+    .roi-scale-row {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: #64748B;
+    }
+    .roi-calc-output {
+      background: #0F172A;
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .roi-out-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 12px;
+    }
+    .roi-out-caption {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #CBD5E1;
+      display: block;
+    }
+    .roi-out-sub {
+      font-size: 0.76rem;
+      color: #94A3B8;
+      display: block;
+      margin-top: 2px;
+    }
+    .roi-out-daily {
+      font-family: var(--font-sans);
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .roi-out-monthly-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .roi-out-monthly {
+      font-family: var(--font-sans);
+      font-size: clamp(1.9rem, 3.2vw, 2.45rem);
+      font-weight: 800;
+      color: #34D399;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+    }
+    .roi-out-mult {
+      display: inline-block;
+      align-self: flex-start;
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #A7F3D0;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 9999px;
+    }
+    .plan-unified-name {
+      font-family: var(--font-sans);
+      font-weight: 800;
+      font-size: 1.65rem;
+      letter-spacing: -0.03em;
+      color: #0F172A;
+      line-height: 1.15;
     }
 
     .single-plan-layout {
@@ -1164,9 +1355,13 @@
       .story-entry { padding: 20px 0; }
       .story-title { font-size: 18px; }
       .story-body { font-size: 14px; }
-      .maths-roi-card { padding: 22px 18px; border-radius: 18px; margin-bottom: 20px; }
+      .maths-roi-card { padding: 22px 16px; border-radius: 18px; margin-bottom: 20px; }
       .maths-headline { font-size: 27px; }
       .maths-subcopy { font-size: 13.5px; }
+      .roi-calc-wrap { grid-template-columns: 1fr; padding: 16px; gap: 16px; }
+      .roi-calc-output { padding: 16px; }
+      .roi-out-daily { font-size: 1.35rem; }
+      .roi-out-monthly { font-size: 1.85rem; }
       .single-plan-card { padding: 20px 16px; border-radius: 16px; }
       .included-matrix-card { border-radius: 16px; }
       .included-matrix-table th, .included-matrix-table td { padding: 11px 12px; font-size: 12.5px; }
@@ -1206,22 +1401,17 @@
     <!-- SECTION 1: CLEAR CONCISE SUMMARY -->
     <section id="hero" class="clinic-hero-editorial">
       <div class="container">
-        <div class="clinic-hero-eyebrow">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          <span>WhatsApp + Instagram AI &amp; Clinic CRM &middot; ₹2,499/mo</span>
-        </div>
-
         <h1 class="clinic-hero-h1">
           Stop losing patients when your front desk is busy.
         </h1>
 
         <p class="clinic-hero-lead">
-          Every clinic needs a reception desk &mdash; online, this is it. Boldlabs replies to WhatsApp &amp; Instagram inquiries in 3 seconds, qualifies patients, books slots into Google Calendar, and tracks every lead in one CRM &amp; Mobile App for ~₹83 a day.
+          Every clinic needs a reception desk &mdash; online, this is it. Boldlabs replies to WhatsApp &amp; Instagram inquiries in 3 seconds, qualifies patients, books slots into Google Calendar, and tracks every lead in one CRM &amp; Mobile App.
         </p>
 
         <div class="clinic-hero-cta-row">
           <button type="button" class="clinic-btn-blue open-trial-modal-btn" data-plan="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)">
-            Start 3 Day Free Trial &rarr;
+            Start 7 Day Free Trial &rarr;
           </button>
           <a href="https://wa.me/919514925790?text=Hi%20Bhuvanesh%2C%20I%20want%20to%20test%20the%20live%20WhatsApp%20%2B%20Instagram%20clinic%20bot." target="_blank" rel="noopener noreferrer" class="clinic-btn-outline">
             Test Live Bot on WhatsApp
@@ -1285,6 +1475,11 @@
                     <img src="/assets/crm-screenshot.png" onerror="this.onerror=null; this.src='../assets/crm-screenshot.png';" alt="Mind Body Recovery Live Clinic CRM Workspace" loading="lazy">
                   </picture>
                 </div>
+                <div class="proof-metrics-bar" aria-label="Mind Body Recovery Key CRM Metrics">
+                  <span class="proof-metric-chip"><strong>₹4,56,876</strong> collected fees</span>
+                  <span class="proof-metric-chip"><strong>1,381</strong> inquiries</span>
+                  <span class="proof-metric-chip"><strong>₹1,166</strong> avg / visit</span>
+                </div>
                 <div class="proof-video-trigger-row">
                   <span style="font-size: 0.8rem; color: #E2E8F0; font-weight: 500;">Dr. Sameer's Video Review</span>
                   <button type="button" class="proof-video-trigger-btn" id="toggle-sameer-video-btn">Watch Video &rarr;</button>
@@ -1324,7 +1519,7 @@
 
             <div class="proof-sticky-actions">
               <button type="button" class="clinic-btn-blue open-trial-modal-btn" data-plan="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)" style="flex: 1;">
-                Start 3 Day Free Trial &rarr;
+                Start 7 Day Free Trial &rarr;
               </button>
               <a href="https://wa.me/919514925790?text=Hi%20Bhuvanesh%2C%20I%20saw%20the%20clinic%20proof%20and%20want%20to%20test%20it%20for%20my%20clinic." target="_blank" rel="noopener noreferrer" class="clinic-btn-outline" style="flex: 1;">
                 Talk on WhatsApp
@@ -1355,7 +1550,7 @@
                 Patients reached out late at night or while practitioners were in active sessions, leaving WhatsApp messages sitting unread. We connected Mind Body Recovery to Boldlabs CRM and 24/7 WhatsApp automation so every inquiry received fees, open slots, and calendar confirmation in 3 seconds, backed by automated 24h &amp; 2h visit reminders.
               </p>
               <p class="story-note">
-                Verified workspace data &middot; Zero missed inquiries &middot; 20+ extra monthly visits from month one
+                Verified CRM export &middot; 392 completed + 200 upcoming visits &middot; ₹4,56,876 collected revenue (₹1,166 avg ticket)
               </p>
             </article>
 
@@ -1402,7 +1597,7 @@
       </div>
     </section>
 
-    <!-- SECTION 3: WHY ₹2,499/MO PAYS FOR ITSELF ("THE MATHS" + SINGLE PLAN) -->
+    <!-- SECTION 3: ONE CLINIC PLAN ("THE MATHS" + ROI CALCULATOR + INCLUDED CAPABILITIES) -->
     <section id="pricing" class="pricing-section">
       <div class="container">
 
@@ -1413,8 +1608,57 @@
             <span class="maths-line-green">is about ₹83 a day.</span>
           </h2>
           <p class="maths-subcopy">
-            One plan with every feature and no tiers &mdash; covering <strong>both WhatsApp &amp; Instagram combined</strong>. At ₹83 a day, recovering even <strong>3&ndash;5 missed consultation appointments</strong> daily pays back the entire monthly cost many times over (even one saved patient covers the whole month). Outside the plan you pay only the WhatsApp conversations Meta bills to you directly.
+            One unified plan (+ GST) with every feature and no tiers &mdash; covering <strong>both WhatsApp &amp; Instagram combined</strong>. Saving even <strong>3&ndash;5 missed consultation appointments</strong> daily pays back the monthly fee many times over. Outside the plan you pay only the WhatsApp conversations Meta bills to you directly.
           </p>
+
+          <div class="roi-calc-wrap" id="clinic-roi-calculator" aria-label="Clinic Missed Appointment ROI Calculator">
+            <div class="roi-calc-inputs">
+              <span class="roi-calc-kicker">INTERACTIVE CLINIC ROI CALCULATOR</span>
+              <div class="roi-slider-group">
+                <div class="roi-slider-header">
+                  <label for="calc-fee" class="roi-slider-label">Avg. Consultation Fee</label>
+                  <span class="roi-slider-val" id="calc-fee-val">₹800</span>
+                </div>
+                <input type="range" id="calc-fee" class="roi-range-input" min="200" max="3000" step="50" value="800">
+                <div class="roi-scale-row">
+                  <span>₹200</span>
+                  <span>₹1,500</span>
+                  <span>₹3,000</span>
+                </div>
+              </div>
+
+              <div class="roi-slider-group">
+                <div class="roi-slider-header">
+                  <label for="calc-missed" class="roi-slider-label">Missed Consultations Saved / Day</label>
+                  <span class="roi-slider-val" id="calc-missed-val">3 visits / day</span>
+                </div>
+                <input type="range" id="calc-missed" class="roi-range-input" min="1" max="8" step="1" value="3">
+                <div class="roi-scale-row">
+                  <span>1 / day</span>
+                  <span>4 / day</span>
+                  <span>8 / day</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="roi-calc-output">
+              <div class="roi-out-row">
+                <div>
+                  <span class="roi-out-caption">RECOVERED PER DAY</span>
+                  <span class="roi-out-sub">vs ₹83/day Boldlabs plan</span>
+                </div>
+                <span class="roi-out-daily" id="calc-daily-rev">₹2,400/day</span>
+              </div>
+              <div class="roi-out-monthly-block">
+                <span class="roi-out-caption">ESTIMATED MONTHLY RECOVERY (30 DAYS)</span>
+                <span class="roi-out-monthly" id="calc-monthly-rev">₹72,000</span>
+                <span class="roi-out-mult" id="calc-roi-mult">28.8x monthly return on plan</span>
+              </div>
+              <button type="button" class="clinic-btn-blue open-trial-modal-btn" data-plan="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)" style="width: 100%; height: 46px; font-size: 0.9rem;">
+                Start 7 Day Free Trial &rarr;
+              </button>
+            </div>
+          </div>
           <div class="maths-roi-stats">
             <span class="maths-roi-chip">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -1442,20 +1686,18 @@
 
               <div class="single-plan-price-wrap">
                 <div style="display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap;">
-                  <span class="price-currency">₹</span>
-                  <span class="price-figure">2,499</span>
-                  <span class="price-period">/ month</span>
-                  <span class="price-gst-pill">+ GST</span>
+                  <span class="plan-unified-name">All-in-One Plan</span>
+                  <span class="price-gst-pill">ZERO TIERS</span>
                 </div>
                 <div class="single-plan-daily-tag">
-                  ~₹83 / day &middot; Saves 3&ndash;5 missed consultations daily
+                  WhatsApp + Instagram Combined &middot; 7-Day Free Trial
                 </div>
               </div>
             </div>
 
             <div>
               <button type="button" class="btn-plan-cta btn-plan-popular open-trial-modal-btn" data-plan="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)">
-                Start 3 Day Free Trial &rarr;
+                Start 7 Day Free Trial &rarr;
               </button>
               <a href="https://wa.me/919514925790?text=Hi%20Bhuvanesh%2C%20I%20want%20to%20activate%20the%20%E2%82%B92%2C499%2Fmo%20WhatsApp%20%2B%20Instagram%20Clinic%20plan." target="_blank" rel="noopener noreferrer" class="btn-plan-cta btn-plan-standard">
                 Chat Directly on WhatsApp
@@ -1471,7 +1713,7 @@
               <thead>
                 <tr>
                   <th style="width: 72%;">Everything Included in Your Clinic Plan</th>
-                  <th style="width: 28%; text-align: right;">₹2,499 Plan</th>
+                  <th style="width: 28%; text-align: right;">Your Plan</th>
                 </tr>
               </thead>
               <tbody>
@@ -1549,13 +1791,13 @@
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              Patients check WhatsApp and Instagram after hours or while your front desk is busy. Missing even 1 consultation pays back the entire ₹2,499 monthly plan (~₹83/day), and clinics like Mind Body Recovery and A3 Ayush Health Care recovered hundreds of visits within months.
+              Patients check WhatsApp and Instagram after hours or while your front desk is busy. Saving even 1 missed consultation more than pays for an entire month of automation, and clinics like Mind Body Recovery and A3 Ayush Health Care recovered hundreds of visits within months.
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-question">
-              <span>Are both WhatsApp and Instagram combined in ₹2,499/mo + GST?</span>
+              <span>Are both WhatsApp and Instagram combined in one plan?</span>
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
@@ -1575,11 +1817,11 @@
 
           <div class="faq-item">
             <button type="button" class="faq-question">
-              <span>Can I keep my existing phone number and test it for 3 days?</span>
+              <span>Can I keep my existing phone number and test it for 7 days?</span>
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              Yes. We configure everything on your existing clinic number and Instagram handle in 15 minutes with zero technical work on your side. You test it live for 3 days before committing.
+              Yes. We configure everything on your existing clinic number and Instagram handle in 15 minutes with zero technical work on your side. You test it live for 7 days before committing.
             </div>
           </div>
         </div>
@@ -1591,12 +1833,12 @@
       <div class="container">
         <h2 class="footer-signoff-title">Treat patients. Keep your calendar full.</h2>
         <p class="footer-signoff-sub">
-          WhatsApp + Instagram AI, Mobile App, and Clinic CRM set up in 15 minutes for ₹2,499/mo (~₹83/day).
+          WhatsApp + Instagram AI, Mobile App, and Clinic CRM set up in 15 minutes with a 7-Day Free Trial.
         </p>
 
         <div class="footer-cta-row">
           <button type="button" class="btn-footer-white open-trial-modal-btn" data-plan="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)">
-            Start 3 Day Free Trial &rarr;
+            Start 7 Day Free Trial &rarr;
           </button>
           <a href="https://wa.me/919514925790?text=Hi%20Bhuvanesh%2C%20I%20want%20to%20test%20the%20live%20WhatsApp%20%2B%20Instagram%20clinic%20bot." target="_blank" rel="noopener noreferrer" class="btn-footer-outline">
             Message Founder on WhatsApp
@@ -1635,7 +1877,7 @@
   <!-- Mobile Bottom Sticky CTA -->
   <div class="mobile-bottom-sticky">
     <button type="button" class="btn-mobile-sticky open-trial-modal-btn" data-plan="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)">
-      <span>Start 3 Day Free Trial &rarr;</span>
+      <span>Start 7 Day Free Trial &rarr;</span>
     </button>
   </div>
 
@@ -1644,7 +1886,7 @@
     <div class="modal-card">
       <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close Modal">&times;</button>
       
-      <span class="modal-header-pill">3 DAY FREE TRIAL</span>
+      <span class="modal-header-pill">7 DAY FREE TRIAL</span>
       <h3 class="modal-title" id="modal-headline">Activate Your Clinic AI Receptionist</h3>
       <p class="modal-sub">Enter your details to test your live clinic WhatsApp + Instagram bot. Zero credit card required.</p>
 
@@ -1662,7 +1904,7 @@
         <input type="hidden" id="selected-plan-name" value="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)">
 
         <button type="submit" class="form-btn-submit" id="submit-lead-btn">
-          Start 3 Day Free Trial on WhatsApp &rarr;
+          Start 7 Day Free Trial on WhatsApp &rarr;
         </button>
 
         <p class="form-micro-copy">
@@ -1703,9 +1945,11 @@
         videoBtn.addEventListener('click', function() {
           showingVideo = !showingVideo;
           if (showingVideo) {
+            proofMediaBox.classList.add('is-video');
             proofMediaBox.innerHTML = '<div class="proof-video-wrap"><iframe src="https://www.youtube.com/embed/_SAj8Nluxm0?autoplay=1&playsinline=1&rel=0&modestbranding=1" title="Dr. Sameer Video Review" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
             videoBtn.textContent = 'Show CRM Screenshot';
           } else {
+            proofMediaBox.classList.remove('is-video');
             proofMediaBox.innerHTML = crmSnapshotHtml;
             videoBtn.textContent = 'Watch Video ->';
           }
@@ -1807,7 +2051,7 @@
             gtag('event', 'generate_lead', { event_category: 'Clinic Lead', event_label: plan, value: 2499 });
           }
 
-          const waMessage = encodeURIComponent('Hi Bhuvanesh, I want to activate the 3 Day Free Trial for my clinic.\n\nClinic / Doctor: ' + doctorName + '\nPhone: ' + doctorPhone + '\nPlan: ' + plan);
+          const waMessage = encodeURIComponent('Hi Bhuvanesh, I want to activate the 7 Day Free Trial for my clinic.\n\nClinic / Doctor: ' + doctorName + '\nPhone: ' + doctorPhone + '\nPlan: ' + plan);
           closeModal();
           window.open('https://wa.me/919514925790?text=' + waMessage, '_blank');
         });
@@ -1821,6 +2065,52 @@
         };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
+      }
+
+      // Interactive Missed-Appointment ROI Calculator
+      const feeSlider = document.getElementById('calc-fee');
+      const missedSlider = document.getElementById('calc-missed');
+      const feeValEl = document.getElementById('calc-fee-val');
+      const missedValEl = document.getElementById('calc-missed-val');
+      const dailyRevEl = document.getElementById('calc-daily-rev');
+      const monthlyRevEl = document.getElementById('calc-monthly-rev');
+      const multEl = document.getElementById('calc-roi-mult');
+
+      function formatINR(num) {
+        return '₹' + Math.round(num).toLocaleString('en-IN');
+      }
+
+      function paintRangeTrack(slider) {
+        if (!slider) return;
+        const min = parseFloat(slider.min) || 0;
+        const max = parseFloat(slider.max) || 100;
+        const val = parseFloat(slider.value) || 0;
+        const pct = ((val - min) / (max - min)) * 100;
+        slider.style.background = 'linear-gradient(90deg, #0055FE ' + pct + '%, #E2E8F0 ' + pct + '%)';
+      }
+
+      function updateCalculator() {
+        if (!feeSlider || !missedSlider) return;
+        const fee = parseInt(feeSlider.value, 10) || 800;
+        const missed = parseInt(missedSlider.value, 10) || 3;
+        const daily = fee * missed;
+        const monthly = daily * 30;
+        const mult = monthly / 2499;
+
+        if (feeValEl) feeValEl.textContent = formatINR(fee);
+        if (missedValEl) missedValEl.textContent = missed + (missed === 1 ? ' visit / day' : ' visits / day');
+        if (dailyRevEl) dailyRevEl.textContent = formatINR(daily) + '/day';
+        if (monthlyRevEl) monthlyRevEl.textContent = formatINR(monthly);
+        if (multEl) multEl.textContent = mult.toFixed(1).replace(/\.0$/, '') + 'x monthly return on plan';
+
+        paintRangeTrack(feeSlider);
+        paintRangeTrack(missedSlider);
+      }
+
+      if (feeSlider && missedSlider) {
+        feeSlider.addEventListener('input', updateCalculator);
+        missedSlider.addEventListener('input', updateCalculator);
+        updateCalculator();
       }
     });
   </script>
