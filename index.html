@@ -1047,7 +1047,7 @@
                 <div>
                   <span class="slide-eyebrow">01 &middot; Website Development</span>
                   <h2 class="slide-heading">Websites built to book, not bounce.</h2>
-                  <p class="slide-copy">
+                  <p class="slide-copy" id="home-slide2-copy">
                     Hand-crafted websites with sub-second mobile speed, clear conversion layout, and built-in calendar &amp; UPI payment flows so visitors turn into paid inquiries.
                   </p>
                   <div class="slide-tags-row">
@@ -1083,7 +1083,7 @@
                 </div>
                 <div style="font-family: var(--font-mono); font-size: 0.72rem; color: #065F46; font-weight: 700; display: flex; justify-content: space-between;">
                   <span>Saves 3&ndash;5 missed visits daily</span>
-                  <span>₹2,499/mo (~₹83/day)</span>
+                  <span id="home-slide2-price">₹2,499/mo (~₹83/day)</span>
                 </div>
               </div>
 
@@ -1091,7 +1091,7 @@
                 <div>
                   <span class="slide-eyebrow slide-eyebrow-green">02 &middot; AI WhatsApp &amp; Instagram Automations</span>
                   <h2 class="slide-heading">24/7 AI Receptionist &amp; Clinic CRM.</h2>
-                  <p class="slide-copy">
+                  <p class="slide-copy" id="home-slide2-copy">
                     One unified plan combining WhatsApp + Instagram automation for ₹2,499/mo (~₹83/day). Replies in English, Tamil, Tanglish &amp; Hindi, qualifies leads, books Google Calendar slots &amp; includes Mobile App.
                   </p>
                   <div class="slide-tags-row">
@@ -1142,7 +1142,7 @@
                 <div>
                   <span class="slide-eyebrow slide-eyebrow-coral">03 &middot; PPC Meta AD Service</span>
                   <h2 class="slide-heading">Meta Ads wired to WhatsApp AI &amp; your calendar.</h2>
-                  <p class="slide-copy">
+                  <p class="slide-copy" id="home-slide2-copy">
                     Most clinics &amp; businesses waste ad budget on slow forms or unanswered DMs. We run targeted Click-to-WhatsApp &amp; Lead-Gen Meta Ads backed by Pixel/CAPI tracking and instant AI replies.
                   </p>
                   <div class="slide-tags-row">
@@ -1552,7 +1552,7 @@
 
           <!-- Plan 2: 24/7 WhatsApp + Instagram AI (Featured) -->
           <div class="plan-card plan-card-featured">
-            <div style="position: absolute; top: -12px; right: 16px; background: #25D366; color: #000000; padding: 3px 10px; font-family: var(--font-mono); font-size: 0.65rem; font-weight: 800; text-transform: uppercase; border-radius: 18px; border: 1px solid #000000;">
+            <div id="home-wa-popular-badge" style="position: absolute; top: -12px; right: 16px; background: #25D366; color: #000000; padding: 3px 10px; font-family: var(--font-mono); font-size: 0.65rem; font-weight: 800; text-transform: uppercase; border-radius: 18px; border: 1px solid #000000;">
               MOST POPULAR &middot; ~₹83/DAY
             </div>
             <div>
@@ -1564,10 +1564,10 @@
 
               <div style="padding: 16px 0; border-top: 1px solid rgba(0, 85, 254, 0.2); border-bottom: 1px solid rgba(0, 85, 254, 0.2); margin-bottom: 16px;">
                 <div style="display: flex; align-items: baseline; gap: 8px;">
-                  <span style="font-size: 2.25rem; font-family: var(--font-display); font-weight: 800; color: #0055FE; line-height: 1;">₹2,499</span>
-                  <span style="font-family: var(--font-mono); font-size: 0.85rem; color: #475569;">/ mo + GST</span>
+                  <span id="home-wa-price-amount" style="font-size: 2.25rem; font-family: var(--font-display); font-weight: 800; color: #0055FE; line-height: 1;">₹2,499</span>
+                  <span id="home-wa-price-period" style="font-family: var(--font-mono); font-size: 0.85rem; color: #475569;">/ mo + GST</span>
                 </div>
-                <span style="display: block; font-family: var(--font-mono); font-size: 0.72rem; color: #047857; font-weight: 700; margin-top: 4px;">About ₹83/day &bull; 7-Day Free Trial &bull; 15-min setup</span>
+                <span id="home-wa-price-daily" style="display: block; font-family: var(--font-mono); font-size: 0.72rem; color: #047857; font-weight: 700; margin-top: 4px;">About ₹83/day &bull; 7-Day Free Trial &bull; 15-min setup</span>
               </div>
 
               <ul style="list-style: none; padding: 0; margin: 0 0 var(--space-lg) 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.86rem; color: #334155;">
@@ -1645,18 +1645,18 @@
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-content">
-              Three focused systems that feed each other: custom-coded Website Development (from ₹13,999), 24/7 AI WhatsApp &amp; Instagram Automations + Clinic CRM (₹2,499/mo + GST), and PPC Meta Ad Services built specifically around Click-to-WhatsApp leads and booked consultations.
+              Three focused systems that feed each other: custom-coded Website Development (from ₹13,999), 24/7 AI WhatsApp &amp; Instagram Automations + Clinic CRM <span id="home-faq1-wa-price">(₹2,499/mo + GST)</span>, and PPC Meta Ad Services built specifically around Click-to-WhatsApp leads and booked consultations.
             </div>
           </div>
 
           <!-- Question 2 -->
           <div class="faq-item">
             <button class="faq-trigger" aria-expanded="false">
-              <span>IS BOTH WHATSAPP AND INSTAGRAM INCLUDED IN ₹2,499/MO?</span>
+              <span>IS BOTH WHATSAPP AND INSTAGRAM INCLUDED IN <span id="home-faq2-title-price">₹2,499/MO</span>?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-content">
-              Yes. You get one unified plan at ₹2,499/month + GST (~₹83/day) covering both WhatsApp &amp; Instagram combined, the AI agent that replies/qualifies/updates leads, Mobile App + Web CRM, tasks, follow-up reminders, activity timeline, and auto/manual lead assignment.
+              Yes. You get one unified plan <span id="home-faq2-ans-price">at ₹2,499/month + GST (~₹83/day)</span> covering both WhatsApp &amp; Instagram combined, the AI agent that replies/qualifies/updates leads, Mobile App + Web CRM, tasks, follow-up reminders, activity timeline, and auto/manual lead assignment.
             </div>
           </div>
 
@@ -1967,9 +1967,11 @@
   </footer>
 
   <!-- Interactivity Script -->
+  <script src="/assets/geo-pricing.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      
+      let homeIsMY = Boolean(window.BoldlabsGeo && window.BoldlabsGeo.getInitialIsMY());
+
       // 0. Troiken-Style Service Slide Switcher & Case Study Filter
       const slidesTrack = document.getElementById('service-slides-track');
       const slideTabs = document.querySelectorAll('.service-slide-tab');
@@ -1985,6 +1987,44 @@
         '<strong>03 PPC Meta AD Service:</strong> Click-to-WhatsApp and lead-gen ads wired straight to your AI receptionist. Free ad audit first.'
       ];
       let currentSlide = 0;
+
+      function applyHomeRegion(isMY) {
+        homeIsMY = Boolean(isMY);
+        slideCaptions[1] = homeIsMY
+          ? '<strong>02 AI WhatsApp Automations:</strong> WhatsApp + Instagram combined at RM 249/mo (~RM 8/day) saving 3–5 missed visits daily.'
+          : '<strong>02 AI WhatsApp Automations:</strong> WhatsApp + Instagram combined at ₹2,499/mo (~₹83/day) saving 3–5 missed visits daily.';
+
+        const slide2Price = document.getElementById('home-slide2-price');
+        const slide2Copy = document.getElementById('home-slide2-copy');
+        const badgeEl = document.getElementById('home-wa-popular-badge');
+        const amountEl = document.getElementById('home-wa-price-amount');
+        const periodEl = document.getElementById('home-wa-price-period');
+        const dailyEl = document.getElementById('home-wa-price-daily');
+        const faq1El = document.getElementById('home-faq1-wa-price');
+        const faq2TitleEl = document.getElementById('home-faq2-title-price');
+        const faq2AnsEl = document.getElementById('home-faq2-ans-price');
+
+        if (slide2Price) slide2Price.textContent = homeIsMY ? 'RM 249/mo (~RM 8/day)' : '₹2,499/mo (~₹83/day)';
+        if (slide2Copy) {
+          slide2Copy.innerHTML = homeIsMY
+            ? 'One unified plan combining WhatsApp + Instagram automation for RM 249/mo (~RM 8/day). Replies in English, Bahasa Melayu, Mandarin &amp; Tamil, qualifies leads, books Google Calendar slots &amp; includes Mobile App.'
+            : 'One unified plan combining WhatsApp + Instagram automation for ₹2,499/mo (~₹83/day). Replies in English, Tamil, Tanglish &amp; Hindi, qualifies leads, books Google Calendar slots &amp; includes Mobile App.';
+        }
+        if (badgeEl) badgeEl.innerHTML = homeIsMY ? 'MOST POPULAR &middot; ~RM 8/DAY' : 'MOST POPULAR &middot; ~₹83/DAY';
+        if (amountEl) amountEl.textContent = homeIsMY ? 'RM 249' : '₹2,499';
+        if (periodEl) periodEl.textContent = homeIsMY ? '/ mo' : '/ mo + GST';
+        if (dailyEl) dailyEl.innerHTML = homeIsMY ? 'About RM 8/day &bull; 7-Day Free Trial &bull; 15-min setup' : 'About ₹83/day &bull; 7-Day Free Trial &bull; 15-min setup';
+        if (faq1El) faq1El.textContent = homeIsMY ? '(RM 249/mo)' : '(₹2,499/mo + GST)';
+        if (faq2TitleEl) faq2TitleEl.textContent = homeIsMY ? 'RM 249/MO' : '₹2,499/MO';
+        if (faq2AnsEl) faq2AnsEl.textContent = homeIsMY ? 'at RM 249/month (~RM 8/day)' : 'at ₹2,499/month + GST (~₹83/day)';
+        if (slideCaptionEl && currentSlide === 1) slideCaptionEl.innerHTML = slideCaptions[1];
+      }
+
+      if (window.BoldlabsGeo) {
+        window.BoldlabsGeo.detectCountry(applyHomeRegion);
+      } else {
+        applyHomeRegion(false);
+      }
 
       function goToSlide(idx) {
         if (!slidesTrack) return;

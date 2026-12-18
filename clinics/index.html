@@ -127,6 +127,7 @@
 
   <!-- Google Tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R792DJ9GDG"></script>
+  <script src="/assets/geo-pricing.js"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -135,6 +136,7 @@
   </script>
 
   <!-- Meta Pixel Code -->
+  <script src="/assets/geo-pricing.js"></script>
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -1695,10 +1697,10 @@
         <div class="maths-roi-card">
           <span class="maths-eyebrow">THE MATHS &middot; WHY CLINICS RECOVER THIS DAILY</span>
           <h2 class="maths-headline">
-            <span class="maths-line-dark">₹2,499 a clinic a month</span>
-            <span class="maths-line-green">is about ₹83 a day.</span>
+            <span class="maths-line-dark" id="maths-line-dark">₹2,499 a clinic a month</span>
+            <span class="maths-line-green" id="maths-line-green">is about ₹83 a day.</span>
           </h2>
-          <p class="maths-subcopy">
+          <p class="maths-subcopy" id="maths-subcopy">
             One unified plan (+ GST) with every feature and no tiers &mdash; covering <strong>both WhatsApp &amp; Instagram combined</strong>. Saving even <strong>3&ndash;5 missed consultation appointments</strong> daily pays back the monthly fee many times over. Outside the plan you pay only the WhatsApp conversations Meta bills to you directly.
           </p>
 
@@ -1712,9 +1714,9 @@
                 </div>
                 <input type="range" id="calc-fee" class="roi-range-input" min="200" max="3000" step="50" value="800">
                 <div class="roi-scale-row">
-                  <span>₹200</span>
-                  <span>₹1,500</span>
-                  <span>₹3,000</span>
+                  <span id="calc-scale-min">₹200</span>
+                  <span id="calc-scale-mid">₹1,500</span>
+                  <span id="calc-scale-max">₹3,000</span>
                 </div>
               </div>
 
@@ -1736,7 +1738,7 @@
               <div class="roi-out-row">
                 <div>
                   <span class="roi-out-caption">RECOVERED PER DAY</span>
-                  <span class="roi-out-sub">vs ₹83/day Boldlabs plan</span>
+                  <span class="roi-out-sub" id="calc-daily-sub">vs ₹83/day Boldlabs plan</span>
                 </div>
                 <span class="roi-out-daily" id="calc-daily-rev">₹2,400/day</span>
               </div>
@@ -1777,10 +1779,10 @@
 
               <div class="single-plan-price-wrap">
                 <div style="display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap;">
-                  <span class="price-currency">₹</span>
-                  <span class="price-figure">2,499</span>
+                  <span class="price-currency" id="plan-currency">₹</span>
+                  <span class="price-figure" id="plan-figure">2,499</span>
                   <span class="price-period">/ month</span>
-                  <span class="price-gst-pill">+ GST</span>
+                  <span class="price-gst-pill" id="plan-gst-pill">+ GST</span>
                 </div>
                 <div class="single-plan-daily-tag">
                   WhatsApp + Instagram Combined &middot; 7-Day Free Trial
@@ -1792,7 +1794,7 @@
               <button type="button" class="btn-plan-cta btn-plan-popular open-trial-modal-btn" data-plan="Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)">
                 Start 7 Day Free Trial &rarr;
               </button>
-              <a href="https://wa.me/919514925790?text=Hi%20Bhuvanesh%2C%20I%20want%20to%20activate%20the%20%E2%82%B92%2C499%2Fmo%20WhatsApp%20%2B%20Instagram%20Clinic%20plan." target="_blank" rel="noopener noreferrer" class="btn-plan-cta btn-plan-standard">
+              <a href="https://wa.me/919514925790?text=Hi%20Bhuvanesh%2C%20I%20want%20to%20activate%20the%20%E2%82%B92%2C499%2Fmo%20WhatsApp%20%2B%20Instagram%20Clinic%20plan." id="clinic-direct-wa-btn" target="_blank" rel="noopener noreferrer" class="btn-plan-cta btn-plan-standard">
                 Chat Directly on WhatsApp
               </a>
               <p class="single-plan-meta-note">
@@ -1822,7 +1824,7 @@
                 <tr>
                   <td>
                     <span class="included-feat-title">AI agent that replies, qualifies &amp; updates the lead</span>
-                    <span class="included-feat-sub">Understands English, Tamil, Tanglish, Hindi &amp; voice notes; updates lead stage automatically</span>
+                    <span class="included-feat-sub" id="ai-langs-sub">Understands English, Tamil, Tanglish, Hindi &amp; voice notes; updates lead stage automatically</span>
                   </td>
                   <td style="text-align: right;">
                     <span class="included-status-pill"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Included</span>
@@ -1878,7 +1880,7 @@
         <div class="compare-header">
           <span class="compare-eyebrow">COMPARE ALTERNATIVES</span>
           <h2 class="compare-title">Evaluating WATI, AISensy, Interakt, or Gallabox?</h2>
-          <p class="compare-sub">See why Indian clinics switch from generic WhatsApp tools to a managed booking system.</p>
+          <p class="compare-sub" id="compare-sub-copy">See why Indian clinics switch from generic WhatsApp tools to a managed booking system.</p>
         </div>
 
         <div class="compare-grid">
@@ -2056,6 +2058,7 @@
     </div>
   </div>
 
+  <script src="/assets/geo-pricing.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function() {
       // Proof Switcher Tabs (01 Mind Body Recovery / 02 A3 Ayush Health Care)
@@ -2160,10 +2163,15 @@
         }
       }
 
+      let currentIsMY = Boolean(window.BoldlabsGeo && window.BoldlabsGeo.getInitialIsMY());
+
       document.querySelectorAll('.open-trial-modal-btn').forEach(btn => {
         btn.addEventListener('click', function(e) {
           e.preventDefault();
-          openModal(this.getAttribute('data-plan') || 'Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)');
+          const defaultPlan = currentIsMY
+            ? 'Complete Clinic AI System - WhatsApp + Instagram (RM 249/mo)'
+            : 'Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)';
+          openModal(this.getAttribute('data-plan') || defaultPlan);
         });
       });
 
@@ -2182,15 +2190,20 @@
           e.preventDefault();
           const doctorName = doctorNameInput ? doctorNameInput.value.trim() : '';
           const doctorPhone = doctorPhoneInput ? doctorPhoneInput.value.trim() : '';
-          const plan = selectedPlanInput ? selectedPlanInput.value : 'Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)';
+          const fallbackPlan = currentIsMY
+            ? 'Complete Clinic AI System - WhatsApp + Instagram (RM 249/mo)'
+            : 'Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)';
+          const plan = selectedPlanInput ? selectedPlanInput.value : fallbackPlan;
           if (!doctorName || !doctorPhone) return;
 
+          const trackVal = currentIsMY ? 249.00 : 2499.00;
+          const trackCur = currentIsMY ? 'MYR' : 'INR';
           if (typeof fbq === 'function') {
-            fbq('track', 'Lead', { content_name: plan, currency: 'INR', value: 2499.00 });
+            fbq('track', 'Lead', { content_name: plan, currency: trackCur, value: trackVal });
             fbq('trackCustom', 'QualifiedClinicLead', { clinic_name: doctorName, phone: doctorPhone, plan: plan });
           }
           if (typeof gtag === 'function') {
-            gtag('event', 'generate_lead', { event_category: 'Clinic Lead', event_label: plan, value: 2499 });
+            gtag('event', 'generate_lead', { event_category: 'Clinic Lead', event_label: plan, value: trackVal });
           }
 
           const waMessage = encodeURIComponent('Hi Bhuvanesh, I want to activate the 7 Day Free Trial for my clinic.\n\nClinic / Doctor: ' + doctorName + '\nPhone: ' + doctorPhone + '\nPlan: ' + plan);
@@ -2209,7 +2222,7 @@
         onScroll();
       }
 
-      // Interactive Missed-Appointment ROI Calculator
+      // Interactive Missed-Appointment ROI Calculator & Malaysia / India Pricing Switcher
       const feeSlider = document.getElementById('calc-fee');
       const missedSlider = document.getElementById('calc-missed');
       const feeValEl = document.getElementById('calc-fee-val');
@@ -2217,8 +2230,16 @@
       const dailyRevEl = document.getElementById('calc-daily-rev');
       const monthlyRevEl = document.getElementById('calc-monthly-rev');
       const multEl = document.getElementById('calc-roi-mult');
+      const scaleMinEl = document.getElementById('calc-scale-min');
+      const scaleMidEl = document.getElementById('calc-scale-mid');
+      const scaleMaxEl = document.getElementById('calc-scale-max');
+      const dailySubEl = document.getElementById('calc-daily-sub');
+      let userAdjustedFee = false;
 
-      function formatINR(num) {
+      function formatCurrency(num) {
+        if (currentIsMY) {
+          return 'RM ' + Math.round(num).toLocaleString('en-MY');
+        }
         return '₹' + Math.round(num).toLocaleString('en-IN');
       }
 
@@ -2233,26 +2254,112 @@
 
       function updateCalculator() {
         if (!feeSlider || !missedSlider) return;
-        const fee = parseInt(feeSlider.value, 10) || 800;
+        const fee = parseInt(feeSlider.value, 10) || (currentIsMY ? 80 : 800);
         const missed = parseInt(missedSlider.value, 10) || 3;
         const daily = fee * missed;
         const monthly = daily * 30;
-        const mult = monthly / 2499;
+        const planPrice = currentIsMY ? 249 : 2499;
+        const mult = monthly / planPrice;
 
-        if (feeValEl) feeValEl.textContent = formatINR(fee);
+        if (feeValEl) feeValEl.textContent = formatCurrency(fee);
         if (missedValEl) missedValEl.textContent = missed + (missed === 1 ? ' visit / day' : ' visits / day');
-        if (dailyRevEl) dailyRevEl.textContent = formatINR(daily) + '/day';
-        if (monthlyRevEl) monthlyRevEl.textContent = formatINR(monthly);
+        if (dailyRevEl) dailyRevEl.textContent = formatCurrency(daily) + '/day';
+        if (monthlyRevEl) monthlyRevEl.textContent = formatCurrency(monthly);
         if (multEl) multEl.textContent = mult.toFixed(1).replace(/\.0$/, '') + 'x monthly return on plan';
 
         paintRangeTrack(feeSlider);
         paintRangeTrack(missedSlider);
       }
 
-      if (feeSlider && missedSlider) {
-        feeSlider.addEventListener('input', updateCalculator);
-        missedSlider.addEventListener('input', updateCalculator);
+      function applyClinicRegion(isMY) {
+        currentIsMY = Boolean(isMY);
+        const planStr = isMY
+          ? 'Complete Clinic AI System - WhatsApp + Instagram (RM 249/mo)'
+          : 'Complete Clinic AI System - WhatsApp + Instagram (₹2,499 + GST/mo)';
+
+        const mathsDark = document.getElementById('maths-line-dark');
+        const mathsGreen = document.getElementById('maths-line-green');
+        const mathsSub = document.getElementById('maths-subcopy');
+        const planCurrencyEl = document.getElementById('plan-currency');
+        const planFigureEl = document.getElementById('plan-figure');
+        const planGstPillEl = document.getElementById('plan-gst-pill');
+        const directWaBtn = document.getElementById('clinic-direct-wa-btn');
+        const aiLangsEl = document.getElementById('ai-langs-sub');
+        const compareSubEl = document.getElementById('compare-sub-copy');
+
+        if (mathsDark) mathsDark.textContent = isMY ? 'RM 249 a clinic a month' : '₹2,499 a clinic a month';
+        if (mathsGreen) mathsGreen.textContent = isMY ? 'is about RM 8 a day.' : 'is about ₹83 a day.';
+        if (mathsSub) {
+          mathsSub.innerHTML = isMY
+            ? 'One unified plan with every feature and no tiers &mdash; covering <strong>both WhatsApp &amp; Instagram combined</strong>. Saving even <strong>3&ndash;5 missed consultation appointments</strong> daily pays back the monthly fee many times over. Outside the plan you pay only the WhatsApp conversations Meta bills to you directly.'
+            : 'One unified plan (+ GST) with every feature and no tiers &mdash; covering <strong>both WhatsApp &amp; Instagram combined</strong>. Saving even <strong>3&ndash;5 missed consultation appointments</strong> daily pays back the monthly fee many times over. Outside the plan you pay only the WhatsApp conversations Meta bills to you directly.';
+        }
+
+        if (planCurrencyEl) {
+          planCurrencyEl.textContent = isMY ? 'RM' : '₹';
+          planCurrencyEl.style.marginRight = isMY ? '6px' : '0';
+        }
+        if (planFigureEl) planFigureEl.textContent = isMY ? '249' : '2,499';
+        if (planGstPillEl) planGstPillEl.style.display = isMY ? 'none' : 'inline-block';
+        if (dailySubEl) dailySubEl.textContent = isMY ? 'vs ~RM 8/day Boldlabs plan' : 'vs ₹83/day Boldlabs plan';
+
+        if (directWaBtn) {
+          const waText = isMY
+            ? 'Hi Bhuvanesh, I want to activate the RM 249/mo WhatsApp + Instagram Clinic plan.'
+            : 'Hi Bhuvanesh, I want to activate the ₹2,499/mo WhatsApp + Instagram Clinic plan.';
+          directWaBtn.href = 'https://wa.me/919514925790?text=' + encodeURIComponent(waText);
+        }
+
+        if (aiLangsEl) {
+          aiLangsEl.textContent = isMY
+            ? 'Understands English, Bahasa Melayu, Mandarin, Tamil & voice notes; updates lead stage automatically'
+            : 'Understands English, Tamil, Tanglish, Hindi & voice notes; updates lead stage automatically';
+        }
+        if (compareSubEl) {
+          compareSubEl.textContent = isMY
+            ? 'See why Malaysian clinics switch from generic WhatsApp tools to a managed booking system.'
+            : 'See why Indian clinics switch from generic WhatsApp tools to a managed booking system.';
+        }
+
+        document.querySelectorAll('.open-trial-modal-btn').forEach(btn => {
+          btn.setAttribute('data-plan', planStr);
+        });
+        if (selectedPlanInput) selectedPlanInput.value = planStr;
+
+        if (feeSlider) {
+          if (isMY) {
+            feeSlider.min = '30';
+            feeSlider.max = '350';
+            feeSlider.step = '10';
+            if (!userAdjustedFee || parseInt(feeSlider.value, 10) > 350) feeSlider.value = '80';
+            if (scaleMinEl) scaleMinEl.textContent = 'RM 30';
+            if (scaleMidEl) scaleMidEl.textContent = 'RM 180';
+            if (scaleMaxEl) scaleMaxEl.textContent = 'RM 350';
+          } else {
+            feeSlider.min = '200';
+            feeSlider.max = '3000';
+            feeSlider.step = '50';
+            if (!userAdjustedFee || parseInt(feeSlider.value, 10) < 200) feeSlider.value = '800';
+            if (scaleMinEl) scaleMinEl.textContent = '₹200';
+            if (scaleMidEl) scaleMidEl.textContent = '₹1,500';
+            if (scaleMaxEl) scaleMaxEl.textContent = '₹3,000';
+          }
+        }
         updateCalculator();
+      }
+
+      if (feeSlider && missedSlider) {
+        feeSlider.addEventListener('input', function() {
+          userAdjustedFee = true;
+          updateCalculator();
+        });
+        missedSlider.addEventListener('input', updateCalculator);
+      }
+
+      if (window.BoldlabsGeo) {
+        window.BoldlabsGeo.detectCountry(applyClinicRegion);
+      } else {
+        applyClinicRegion(false);
       }
     });
   </script>
